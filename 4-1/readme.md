@@ -4,7 +4,7 @@
 
 ## Figma 프로토타입
 
-[편한여행 프로토타입 열기]([FIGMA_프로토타입_URL](https://www.figma.com/proto/YclwIv041dQFbigkU9jLd5/%ED%8E%B8%ED%95%9C%EC%97%AC%ED%96%89?node-id=2-5586&t=wGKEVUvd0llF4u6i-1&scaling=contain&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=2%3A5586))
+[편한여행 프로토타입 열기]([https://www.figma.com/proto/YclwIv041dQFbigkU9jLd5/%ED%8E%B8%ED%95%9C%EC%97%AC%ED%96%89?node-id=2-5586&t=wGKEVUvd0llF4u6i-1&scaling=contain&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=2%3A5586
 
 메인에서 **내 여행 찾기**를 누르면 같은 화면의 조건 입력 영역으로 이동합니다. **여행지 추천받기**를 누른 뒤 강릉 카드의 **이 여행지로 일정 만들기**를 누르면 1박 2일 일정이 열립니다. 일정 화면에서 **추천 목록으로** 돌아갈 수 있습니다.
 
